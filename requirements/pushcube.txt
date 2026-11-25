@@ -1,0 +1,6 @@
+# Recorded ManiSkill/SAPIEN revision. Host graphics drivers are a separate prerequisite.
+# Install the matching PyTorch build separately; see docs/ENVIRONMENT_zh.md.
+numpy==1.24.4
+gymnasium==0.29.1
+sapien==3.0.0b1
+git+https://github.com/haosulab/ManiSkill.git@0de43f1f5e10dabd860baacbcbd10ab443e998b1

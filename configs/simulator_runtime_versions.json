@@ -1,0 +1,44 @@
+{
+  "door": {
+    "python": "3.10",
+    "packages": {
+      "robosuite": "1.4.1",
+      "mujoco": "3.1.5",
+      "numpy": "1.26.0",
+      "gymnasium": "0.29.1",
+      "torch": "2.6.0.dev20241112"
+    }
+  },
+  "metaworld": {
+    "python": "3.10",
+    "packages": {
+      "metaworld": "2.0.0",
+      "mujoco": "2.3.7",
+      "numpy": "1.24.4",
+      "gymnasium": "0.29.1",
+      "torch": "2.6.0.dev20241112"
+    },
+    "sources": {
+      "metaworld": {
+        "url": "https://github.com/Farama-Foundation/Metaworld.git",
+        "commit": "c822f28f582ba1ad49eb5dcf61016566f28003ba"
+      }
+    }
+  },
+  "pushcube": {
+    "python": "3.10",
+    "packages": {
+      "mani-skill": "3.0.0b18",
+      "sapien": "3.0.0b1",
+      "numpy": "1.24.4",
+      "gymnasium": "0.29.1",
+      "torch": "2.6.0.dev20241112"
+    },
+    "sources": {
+      "mani-skill": {
+        "url": "https://github.com/haosulab/ManiSkill.git",
+        "commit": "0de43f1f5e10dabd860baacbcbd10ab443e998b1"
+      }
+    }
+  }
+}

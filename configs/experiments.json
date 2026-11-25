@@ -1,0 +1,54 @@
+{
+  "schema": "pairs.release_experiments.v1",
+  "pusht_pairing": {
+    "collection_repeats": 3,
+    "planned_contexts_per_repeat": 64,
+    "retained_contexts": [
+      64,
+      62,
+      64
+    ],
+    "candidate_parameters_degrees": [
+      -45,
+      -30,
+      -15,
+      0,
+      15,
+      30,
+      45
+    ],
+    "response_steps": 3,
+    "feature_dim": 30,
+    "evaluation_episodes_per_method": 450,
+    "backbone": "visual LE-WM",
+    "updated_module": "action adapter"
+  },
+  "controlled_predictor": {
+    "factual": "full predictor latent transition MSE",
+    "paired_effect": "factual MSE plus matched first-block latent-effect MSE",
+    "policy_control": "success-only action-adapter preferences",
+    "action_block_physical_steps": 5,
+    "replanning_physical_steps": 25,
+    "optimizer": "AdamW",
+    "lr": 5e-05,
+    "weight_decay": 0.0001,
+    "max_epochs": 200,
+    "patience": 40,
+    "original_latent_pool_bundled": false
+  },
+  "cjepa_transfer": {
+    "repeats": 3,
+    "evaluation_episodes_per_repeat": 50,
+    "retrain_adapter": false
+  },
+  "manipulation": {
+    "Door": "fixed OSC-pose controller",
+    "PushCube": "delay-sensitive fixed controller",
+    "Drawer": "frozen state BC",
+    "Button": "frozen state BC",
+    "success_metrics": [
+      "success_once",
+      "success_terminal"
+    ]
+  }
+}

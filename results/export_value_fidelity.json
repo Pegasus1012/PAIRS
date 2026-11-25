@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "npz_byte_identical": 8469,
+  "json_numeric_fields_verified": 8300,
+  "checkpoint_tensors_verified": 125,
+  "scope": "Project-exported JSON numeric fields and checkpoint tensor/normalization values retained; redactions limited to metadata strings and serialization containers"
+}

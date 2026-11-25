@@ -1,0 +1,76 @@
+{
+  "status": "local_cpu_checks_passed",
+  "editable_install": "PASS",
+  "unit_tests": {
+    "passed": 4,
+    "failed": 0
+  },
+  "offline_training_and_archived_checkpoint_parity": {
+    "status": "PASS",
+    "max_prediction_error_degrees": 5.7220458984375e-06,
+    "archived_best_epoch": 6,
+    "retrained_best_epoch": 6,
+    "retrained_validation_pair_accuracy": 0.8468084931373596,
+    "scope": "Offline head training parity; no new simulator success evaluation"
+  },
+  "complete_archived_result_recount": "PASS; see results/recomputed.json",
+  "source_value_fidelity": {
+    "status": "PASS",
+    "npz_byte_identical": 8469,
+    "json_numeric_fields_verified": 8300,
+    "checkpoint_tensors_verified": 125,
+    "scope": "Project-exported JSON numeric fields and checkpoint tensor/normalization values retained; redactions limited to metadata strings and serialization containers"
+  },
+  "upstream_revision_checkout_and_overlay_preparation": "PASS (offline local git sources at recorded commits)",
+  "collector_import_and_help": "PASS; no simulator rollout launched",
+  "shell_entry_point_syntax": "PASS",
+  "gpu_training_or_evaluation_launched": false,
+  "controlled_predictor_training_cache": "missing; not reconstructed or substituted",
+  "checkpoint_and_numeric_data_metadata": "sanitized; original values preserved",
+  "wheel_build": "PASS",
+  "public_file_integrity": {
+    "status": "PASS",
+    "exported_files_verified": 17021,
+    "public_text_privacy": "PASS",
+    "python_syntax": "PASS",
+    "scope": "Artifact integrity and public-text checks; does not establish GPU reproduction or third-party redistribution rights"
+  },
+  "repository_only_final_integrity": {
+    "status": "PASS",
+    "exported_files_verified": 411,
+    "separate_assets_checked": false,
+    "public_text_privacy": "PASS",
+    "python_syntax": "PASS",
+    "scope": "Artifact integrity and public-text checks; does not establish GPU reproduction or third-party redistribution rights"
+  },
+  "python_whitespace_changes": "AST-equivalent",
+  "git_whitespace_check": "PASS",
+  "environment_import_check_cpu": {
+    "status": "PASS",
+    "profile": "cpu",
+    "python": "3.10.12",
+    "packages": [
+      {
+        "distribution": "numpy",
+        "module": "numpy",
+        "status": "PASS",
+        "version": "2.2.6"
+      },
+      {
+        "distribution": "torch",
+        "module": "torch",
+        "status": "PASS",
+        "version": "2.13.0"
+      },
+      {
+        "distribution": "pytest",
+        "module": "pytest",
+        "status": "PASS",
+        "version": "9.1.1"
+      }
+    ],
+    "scope": "Import/version checks only; no environment reset, rendering, GPU evaluation or simulator-parity claim"
+  },
+  "environment_documentation": "CPU install/run commands, pinned simulator commits and per-task dependency files added; clean GPU installation not claimed",
+  "external_publication_at_validation_time": "not performed"
+}

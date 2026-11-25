@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code or its paired-outcome artifacts, cite PAIRS."
+title: "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution"
+type: software
+authors:
+  - name: PAIRS contributors
+version: 0.1.0
+date-released: 2026-11-25

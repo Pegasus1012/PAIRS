@@ -1,0 +1,1761 @@
+{
+  "scope": "Archived per-episode flags, recomputed without importing paper-reported cells",
+  "pusht": {
+    "frozen": {
+      "episodes": 450,
+      "successes": 107,
+      "success_percent": 23.77777777777778,
+      "repeat_percent": [
+        27.333333333333332,
+        18.0,
+        26.0
+      ],
+      "repeat_sd_percent": 5.047918529600243
+    },
+    "paired": {
+      "episodes": 450,
+      "successes": 243,
+      "success_percent": 54.0,
+      "repeat_percent": [
+        56.666666666666664,
+        44.666666666666664,
+        60.66666666666667
+      ],
+      "repeat_sd_percent": 8.326663997864534
+    },
+    "unpaired": {
+      "episodes": 450,
+      "successes": 116,
+      "success_percent": 25.77777777777778,
+      "repeat_percent": [
+        28.666666666666668,
+        23.333333333333332,
+        25.333333333333336
+      ],
+      "repeat_sd_percent": 2.6943012562182544
+    },
+    "shuffled": {
+      "episodes": 450,
+      "successes": 118,
+      "success_percent": 26.222222222222225,
+      "repeat_percent": [
+        29.333333333333332,
+        21.333333333333336,
+        28.000000000000004
+      ],
+      "repeat_sd_percent": 4.286067004885757
+    }
+  },
+  "controlled_predictor": {
+    "frozen": {
+      "episodes": 450,
+      "successes": 111,
+      "success_percent": 24.666666666666668,
+      "repeat_percent": [
+        22.666666666666664,
+        22.666666666666664,
+        28.666666666666668
+      ],
+      "repeat_sd_percent": 3.4641016151377566
+    },
+    "wm_factual": {
+      "episodes": 450,
+      "successes": 115,
+      "success_percent": 25.555555555555554,
+      "repeat_percent": [
+        24.666666666666668,
+        26.0,
+        26.0
+      ],
+      "repeat_sd_percent": 0.7698003589195004
+    },
+    "wm_paired": {
+      "episodes": 450,
+      "successes": 116,
+      "success_percent": 25.77777777777778,
+      "repeat_percent": [
+        26.0,
+        19.333333333333332,
+        32.0
+      ],
+      "repeat_sd_percent": 6.336256635281447
+    },
+    "policy": {
+      "episodes": 450,
+      "successes": 220,
+      "success_percent": 48.888888888888886,
+      "repeat_percent": [
+        47.333333333333336,
+        46.666666666666664,
+        52.666666666666664
+      ],
+      "repeat_sd_percent": 3.288588574877497
+    },
+    "predictor": {
+      "episodes": 450,
+      "successes": 105,
+      "success_percent": 23.333333333333332,
+      "repeat_percent": [
+        21.333333333333336,
+        21.333333333333336,
+        27.333333333333332
+      ],
+      "repeat_sd_percent": 3.4641016151377526
+    }
+  },
+  "cjepa": {
+    "frozen": {
+      "episodes": 150,
+      "successes": 35,
+      "success_percent": 23.333333333333332,
+      "repeat_percent": [
+        26.0,
+        22.0,
+        22.0
+      ],
+      "repeat_sd_percent": 2.3094010767585034
+    },
+    "doppler": {
+      "episodes": 150,
+      "successes": 76,
+      "success_percent": 50.66666666666667,
+      "repeat_percent": [
+        54.0,
+        42.0,
+        56.00000000000001
+      ],
+      "repeat_sd_percent": 7.5718777944003675
+    }
+  },
+  "outcome_source": {
+    "frozen": {
+      "episodes": 450,
+      "successes": 111,
+      "success_percent": 24.666666666666668,
+      "repeat_percent": [
+        22.666666666666664,
+        22.666666666666664,
+        28.666666666666668
+      ],
+      "repeat_sd_percent": 3.4641016151377566
+    },
+    "imagined": {
+      "episodes": 450,
+      "successes": 111,
+      "success_percent": 24.666666666666668,
+      "repeat_percent": [
+        24.666666666666668,
+        21.333333333333336,
+        28.000000000000004
+      ],
+      "repeat_sd_percent": 3.333333333333334
+    },
+    "executed": {
+      "episodes": 450,
+      "successes": 146,
+      "success_percent": 32.44444444444444,
+      "repeat_percent": [
+        34.0,
+        28.000000000000004,
+        35.333333333333336
+      ],
+      "repeat_sd_percent": 3.906310184721542
+    },
+    "terminal": {
+      "episodes": 450,
+      "successes": 219,
+      "success_percent": 48.66666666666667,
+      "repeat_percent": [
+        44.0,
+        46.666666666666664,
+        55.333333333333336
+      ],
+      "repeat_sd_percent": 5.925462944877061
+    }
+  },
+  "pushcube_controller": {
+    "frozen": {
+      "episodes": 450,
+      "successes": 311,
+      "success_percent": 69.11111111111111,
+      "repeat_percent": [
+        70.66666666666667,
+        67.33333333333333,
+        69.33333333333334
+      ],
+      "repeat_sd_percent": 1.6777409856157277
+    },
+    "paired": {
+      "episodes": 450,
+      "successes": 366,
+      "success_percent": 81.33333333333333,
+      "repeat_percent": [
+        80.0,
+        88.0,
+        76.0
+      ],
+      "repeat_sd_percent": 6.110100926607786
+    },
+    "unpaired": {
+      "episodes": 450,
+      "successes": 268,
+      "success_percent": 59.55555555555555,
+      "repeat_percent": [
+        52.666666666666664,
+        63.33333333333333,
+        62.66666666666667
+      ],
+      "repeat_sd_percent": 5.975257626555002
+    },
+    "shuffled": {
+      "episodes": 450,
+      "successes": 188,
+      "success_percent": 41.77777777777778,
+      "repeat_percent": [
+        31.333333333333336,
+        52.0,
+        42.0
+      ],
+      "repeat_sd_percent": 10.335125292651986
+    },
+    "oracle": {
+      "episodes": 450,
+      "successes": 406,
+      "success_percent": 90.22222222222223,
+      "repeat_percent": [
+        88.66666666666667,
+        94.66666666666667,
+        87.33333333333333
+      ],
+      "repeat_sd_percent": 3.906310184721547
+    }
+  },
+  "factual_policy": {
+    "frozen": {
+      "episodes": 450,
+      "successes": 121,
+      "success_percent": 26.88888888888889,
+      "repeat_percent": [
+        30.0,
+        19.333333333333332,
+        31.333333333333336
+      ],
+      "repeat_sd_percent": 6.577177149754998
+    },
+    "factual": {
+      "episodes": 450,
+      "successes": 154,
+      "success_percent": 34.22222222222222,
+      "repeat_percent": [
+        34.66666666666667,
+        36.666666666666664,
+        31.333333333333336
+      ],
+      "repeat_sd_percent": 2.694301256218252
+    }
+  },
+  "candidate_count": {
+    "2": {
+      "episodes": 450,
+      "successes": 173,
+      "success_percent": 38.44444444444444,
+      "repeat_percent": [
+        40.666666666666664,
+        24.666666666666668,
+        50.0
+      ],
+      "repeat_sd_percent": 12.812031382577398
+    },
+    "4": {
+      "episodes": 450,
+      "successes": 240,
+      "success_percent": 53.333333333333336,
+      "repeat_percent": [
+        55.333333333333336,
+        54.0,
+        50.66666666666667
+      ],
+      "repeat_sd_percent": 2.4037008503093245
+    },
+    "7": {
+      "episodes": 450,
+      "successes": 257,
+      "success_percent": 57.111111111111114,
+      "repeat_percent": [
+        58.666666666666664,
+        51.33333333333333,
+        61.33333333333333
+      ],
+      "repeat_sd_percent": 5.178302310102686
+    }
+  },
+  "larger_planner": {
+    "larger": {
+      "episodes": 450,
+      "successes": 123,
+      "success_percent": 27.333333333333332,
+      "repeat_percent": [
+        28.000000000000004,
+        25.333333333333336,
+        28.666666666666668
+      ],
+      "repeat_sd_percent": 1.7638342073763935
+    }
+  },
+  "door": {
+    "Door/evaluation": {
+      "frozen": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 236,
+          "success_percent": 52.44444444444445,
+          "repeat_percent": [
+            52.666666666666664,
+            52.0,
+            52.666666666666664
+          ],
+          "repeat_sd_percent": 0.38490017945974914
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 230,
+          "success_percent": 51.11111111111111,
+          "repeat_percent": [
+            51.33333333333333,
+            50.66666666666667,
+            51.33333333333333
+          ],
+          "repeat_sd_percent": 0.38490017945974503
+        }
+      },
+      "paired": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 409,
+          "success_percent": 90.88888888888889,
+          "repeat_percent": [
+            92.0,
+            88.0,
+            92.66666666666666
+          ],
+          "repeat_sd_percent": 2.5239592648001183
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 409,
+          "success_percent": 90.88888888888889,
+          "repeat_percent": [
+            92.0,
+            88.0,
+            92.66666666666666
+          ],
+          "repeat_sd_percent": 2.5239592648001183
+        }
+      },
+      "factual": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 410,
+          "success_percent": 91.11111111111111,
+          "repeat_percent": [
+            93.33333333333333,
+            87.33333333333333,
+            92.66666666666666
+          ],
+          "repeat_sd_percent": 3.288588574877497
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 409,
+          "success_percent": 90.88888888888889,
+          "repeat_percent": [
+            93.33333333333333,
+            87.33333333333333,
+            92.0
+          ],
+          "repeat_sd_percent": 3.150543750835073
+        }
+      },
+      "placebo": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 236,
+          "success_percent": 52.44444444444445,
+          "repeat_percent": [
+            52.666666666666664,
+            52.0,
+            52.666666666666664
+          ],
+          "repeat_sd_percent": 0.38490017945974914
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 230,
+          "success_percent": 51.11111111111111,
+          "repeat_percent": [
+            51.33333333333333,
+            50.66666666666667,
+            51.33333333333333
+          ],
+          "repeat_sd_percent": 0.38490017945974503
+        }
+      },
+      "shuffled": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 203,
+          "success_percent": 45.111111111111114,
+          "repeat_percent": [
+            45.33333333333333,
+            42.0,
+            48.0
+          ],
+          "repeat_sd_percent": 3.0061665018819292
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 200,
+          "success_percent": 44.44444444444444,
+          "repeat_percent": [
+            44.666666666666664,
+            41.333333333333336,
+            47.333333333333336
+          ],
+          "repeat_sd_percent": 3.0061665018819292
+        }
+      },
+      "unpaired": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 223,
+          "success_percent": 49.55555555555556,
+          "repeat_percent": [
+            50.66666666666667,
+            64.0,
+            34.0
+          ],
+          "repeat_sd_percent": 15.030832509409647
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 220,
+          "success_percent": 48.888888888888886,
+          "repeat_percent": [
+            50.66666666666667,
+            62.66666666666667,
+            33.33333333333333
+          ],
+          "repeat_sd_percent": 14.747253353810724
+        }
+      }
+    },
+    "Door_nominal/nominal": {
+      "frozen": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 422,
+          "success_percent": 93.77777777777779,
+          "repeat_percent": [
+            94.0,
+            92.66666666666666,
+            94.66666666666667
+          ],
+          "repeat_sd_percent": 1.0183501544346385
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 422,
+          "success_percent": 93.77777777777779,
+          "repeat_percent": [
+            94.0,
+            92.66666666666666,
+            94.66666666666667
+          ],
+          "repeat_sd_percent": 1.0183501544346385
+        }
+      },
+      "factual": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 431,
+          "success_percent": 95.77777777777777,
+          "repeat_percent": [
+            98.0,
+            93.33333333333333,
+            96.0
+          ],
+          "repeat_sd_percent": 2.341256389522833
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 430,
+          "success_percent": 95.55555555555556,
+          "repeat_percent": [
+            97.33333333333334,
+            93.33333333333333,
+            96.0
+          ],
+          "repeat_sd_percent": 2.036700308869269
+        }
+      },
+      "shuffled": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 279,
+          "success_percent": 62.0,
+          "repeat_percent": [
+            62.66666666666667,
+            60.66666666666667,
+            62.66666666666667
+          ],
+          "repeat_sd_percent": 1.1547005383792517
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 277,
+          "success_percent": 61.55555555555555,
+          "repeat_percent": [
+            62.66666666666667,
+            59.333333333333336,
+            62.66666666666667
+          ],
+          "repeat_sd_percent": 1.9245008972987538
+        }
+      },
+      "unpaired": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 321,
+          "success_percent": 71.33333333333334,
+          "repeat_percent": [
+            51.33333333333333,
+            76.0,
+            86.66666666666667
+          ],
+          "repeat_sd_percent": 18.12303629209092
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 319,
+          "success_percent": 70.88888888888889,
+          "repeat_percent": [
+            51.33333333333333,
+            74.66666666666667,
+            86.66666666666667
+          ],
+          "repeat_sd_percent": 17.96704802728637
+        }
+      },
+      "paired": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 433,
+          "success_percent": 96.22222222222221,
+          "repeat_percent": [
+            94.66666666666667,
+            95.33333333333334,
+            98.66666666666667
+          ],
+          "repeat_sd_percent": 2.143033502442878
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 433,
+          "success_percent": 96.22222222222221,
+          "repeat_percent": [
+            94.66666666666667,
+            95.33333333333334,
+            98.66666666666667
+          ],
+          "repeat_sd_percent": 2.143033502442878
+        }
+      },
+      "placebo": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 422,
+          "success_percent": 93.77777777777779,
+          "repeat_percent": [
+            94.0,
+            92.66666666666666,
+            94.66666666666667
+          ],
+          "repeat_sd_percent": 1.0183501544346385
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 422,
+          "success_percent": 93.77777777777779,
+          "repeat_percent": [
+            94.0,
+            92.66666666666666,
+            94.66666666666667
+          ],
+          "repeat_sd_percent": 1.0183501544346385
+        }
+      }
+    }
+  },
+  "metaworld": {
+    "drawer-open-v2/shifted": {
+      "frozen": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 203,
+          "success_percent": 45.111111111111114,
+          "repeat_percent": [
+            46.666666666666664,
+            46.0,
+            42.66666666666667
+          ],
+          "repeat_sd_percent": 2.1430335024428753
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 203,
+          "success_percent": 45.111111111111114,
+          "repeat_percent": [
+            46.666666666666664,
+            46.0,
+            42.66666666666667
+          ],
+          "repeat_sd_percent": 2.1430335024428753
+        }
+      },
+      "placebo": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 203,
+          "success_percent": 45.111111111111114,
+          "repeat_percent": [
+            46.666666666666664,
+            46.0,
+            42.66666666666667
+          ],
+          "repeat_sd_percent": 2.1430335024428753
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 203,
+          "success_percent": 45.111111111111114,
+          "repeat_percent": [
+            46.666666666666664,
+            46.0,
+            42.66666666666667
+          ],
+          "repeat_sd_percent": 2.1430335024428753
+        }
+      },
+      "paired": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 450,
+          "success_percent": 100.0,
+          "repeat_percent": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "repeat_sd_percent": 0.0
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 450,
+          "success_percent": 100.0,
+          "repeat_percent": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "repeat_sd_percent": 0.0
+        }
+      },
+      "shuffled": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 212,
+          "success_percent": 47.11111111111111,
+          "repeat_percent": [
+            47.333333333333336,
+            54.0,
+            40.0
+          ],
+          "repeat_sd_percent": 7.0026450029283245
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 212,
+          "success_percent": 47.11111111111111,
+          "repeat_percent": [
+            47.333333333333336,
+            54.0,
+            40.0
+          ],
+          "repeat_sd_percent": 7.0026450029283245
+        }
+      },
+      "factual": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 450,
+          "success_percent": 100.0,
+          "repeat_percent": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "repeat_sd_percent": 0.0
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 450,
+          "success_percent": 100.0,
+          "repeat_percent": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "repeat_sd_percent": 0.0
+        }
+      },
+      "pair_bce_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 449,
+          "success_percent": 99.77777777777777,
+          "repeat_percent": [
+            100.0,
+            99.33333333333333,
+            100.0
+          ],
+          "repeat_sd_percent": 0.38490017945975324
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 449,
+          "success_percent": 99.77777777777777,
+          "repeat_percent": [
+            100.0,
+            99.33333333333333,
+            100.0
+          ],
+          "repeat_sd_percent": 0.38490017945975324
+        }
+      },
+      "unpaired": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 212,
+          "success_percent": 47.11111111111111,
+          "repeat_percent": [
+            44.0,
+            54.0,
+            43.333333333333336
+          ],
+          "repeat_sd_percent": 5.975257626555
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 212,
+          "success_percent": 47.11111111111111,
+          "repeat_percent": [
+            44.0,
+            54.0,
+            43.333333333333336
+          ],
+          "repeat_sd_percent": 5.975257626555
+        }
+      },
+      "unpaired_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 212,
+          "success_percent": 47.11111111111111,
+          "repeat_percent": [
+            44.0,
+            54.0,
+            43.333333333333336
+          ],
+          "repeat_sd_percent": 5.975257626555
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 212,
+          "success_percent": 47.11111111111111,
+          "repeat_percent": [
+            44.0,
+            54.0,
+            43.333333333333336
+          ],
+          "repeat_sd_percent": 5.975257626555
+        }
+      },
+      "pair_bce": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 449,
+          "success_percent": 99.77777777777777,
+          "repeat_percent": [
+            100.0,
+            99.33333333333333,
+            100.0
+          ],
+          "repeat_sd_percent": 0.38490017945975324
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 449,
+          "success_percent": 99.77777777777777,
+          "repeat_percent": [
+            100.0,
+            99.33333333333333,
+            100.0
+          ],
+          "repeat_sd_percent": 0.38490017945975324
+        }
+      },
+      "factual_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 450,
+          "success_percent": 100.0,
+          "repeat_percent": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "repeat_sd_percent": 0.0
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 450,
+          "success_percent": 100.0,
+          "repeat_percent": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "repeat_sd_percent": 0.0
+        }
+      },
+      "shuffled_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 212,
+          "success_percent": 47.11111111111111,
+          "repeat_percent": [
+            47.333333333333336,
+            54.0,
+            40.0
+          ],
+          "repeat_sd_percent": 7.0026450029283245
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 212,
+          "success_percent": 47.11111111111111,
+          "repeat_percent": [
+            47.333333333333336,
+            54.0,
+            40.0
+          ],
+          "repeat_sd_percent": 7.0026450029283245
+        }
+      },
+      "paired_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 450,
+          "success_percent": 100.0,
+          "repeat_percent": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "repeat_sd_percent": 0.0
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 450,
+          "success_percent": 100.0,
+          "repeat_percent": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "repeat_sd_percent": 0.0
+        }
+      }
+    },
+    "drawer-open-v2/nominal": {
+      "frozen": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 450,
+          "success_percent": 100.0,
+          "repeat_percent": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "repeat_sd_percent": 0.0
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 450,
+          "success_percent": 100.0,
+          "repeat_percent": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "repeat_sd_percent": 0.0
+        }
+      },
+      "pair_bce_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 448,
+          "success_percent": 99.55555555555556,
+          "repeat_percent": [
+            100.0,
+            98.66666666666667,
+            100.0
+          ],
+          "repeat_sd_percent": 0.7698003589194984
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 448,
+          "success_percent": 99.55555555555556,
+          "repeat_percent": [
+            100.0,
+            98.66666666666667,
+            100.0
+          ],
+          "repeat_sd_percent": 0.7698003589194984
+        }
+      },
+      "shuffled": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 107,
+          "success_percent": 23.77777777777778,
+          "repeat_percent": [
+            21.333333333333336,
+            28.000000000000004,
+            22.0
+          ],
+          "repeat_sd_percent": 3.671713698190736
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 107,
+          "success_percent": 23.77777777777778,
+          "repeat_percent": [
+            21.333333333333336,
+            28.000000000000004,
+            22.0
+          ],
+          "repeat_sd_percent": 3.671713698190736
+        }
+      },
+      "pair_bce": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 198,
+          "success_percent": 44.0,
+          "repeat_percent": [
+            31.333333333333336,
+            54.666666666666664,
+            46.0
+          ],
+          "repeat_sd_percent": 11.79453734196942
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 198,
+          "success_percent": 44.0,
+          "repeat_percent": [
+            31.333333333333336,
+            54.666666666666664,
+            46.0
+          ],
+          "repeat_sd_percent": 11.79453734196942
+        }
+      },
+      "unpaired_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 438,
+          "success_percent": 97.33333333333334,
+          "repeat_percent": [
+            100.0,
+            92.0,
+            100.0
+          ],
+          "repeat_sd_percent": 4.618802153517006
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 438,
+          "success_percent": 97.33333333333334,
+          "repeat_percent": [
+            100.0,
+            92.0,
+            100.0
+          ],
+          "repeat_sd_percent": 4.618802153517006
+        }
+      },
+      "paired_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 425,
+          "success_percent": 94.44444444444444,
+          "repeat_percent": [
+            95.33333333333334,
+            90.66666666666666,
+            97.33333333333334
+          ],
+          "repeat_sd_percent": 3.4210676262979334
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 425,
+          "success_percent": 94.44444444444444,
+          "repeat_percent": [
+            95.33333333333334,
+            90.66666666666666,
+            97.33333333333334
+          ],
+          "repeat_sd_percent": 3.4210676262979334
+        }
+      },
+      "paired": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 146,
+          "success_percent": 32.44444444444444,
+          "repeat_percent": [
+            48.66666666666667,
+            12.666666666666668,
+            36.0
+          ],
+          "repeat_sd_percent": 18.261475336934897
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 146,
+          "success_percent": 32.44444444444444,
+          "repeat_percent": [
+            48.66666666666667,
+            12.666666666666668,
+            36.0
+          ],
+          "repeat_sd_percent": 18.261475336934897
+        }
+      },
+      "placebo": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 450,
+          "success_percent": 100.0,
+          "repeat_percent": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "repeat_sd_percent": 0.0
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 450,
+          "success_percent": 100.0,
+          "repeat_percent": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "repeat_sd_percent": 0.0
+        }
+      },
+      "shuffled_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 435,
+          "success_percent": 96.66666666666667,
+          "repeat_percent": [
+            95.33333333333334,
+            97.33333333333334,
+            97.33333333333334
+          ],
+          "repeat_sd_percent": 1.1547005383792517
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 435,
+          "success_percent": 96.66666666666667,
+          "repeat_percent": [
+            95.33333333333334,
+            97.33333333333334,
+            97.33333333333334
+          ],
+          "repeat_sd_percent": 1.1547005383792517
+        }
+      },
+      "unpaired": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 136,
+          "success_percent": 30.22222222222222,
+          "repeat_percent": [
+            48.0,
+            23.333333333333332,
+            19.333333333333332
+          ],
+          "repeat_sd_percent": 15.525367533074284
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 136,
+          "success_percent": 30.22222222222222,
+          "repeat_percent": [
+            48.0,
+            23.333333333333332,
+            19.333333333333332
+          ],
+          "repeat_sd_percent": 15.525367533074284
+        }
+      },
+      "factual_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 436,
+          "success_percent": 96.88888888888889,
+          "repeat_percent": [
+            95.33333333333334,
+            97.33333333333334,
+            98.0
+          ],
+          "repeat_sd_percent": 1.3877773329774181
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 436,
+          "success_percent": 96.88888888888889,
+          "repeat_percent": [
+            95.33333333333334,
+            97.33333333333334,
+            98.0
+          ],
+          "repeat_sd_percent": 1.3877773329774181
+        }
+      },
+      "factual": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 203,
+          "success_percent": 45.111111111111114,
+          "repeat_percent": [
+            50.66666666666667,
+            29.333333333333332,
+            55.333333333333336
+          ],
+          "repeat_sd_percent": 13.861751265556176
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 203,
+          "success_percent": 45.111111111111114,
+          "repeat_percent": [
+            50.66666666666667,
+            29.333333333333332,
+            55.333333333333336
+          ],
+          "repeat_sd_percent": 13.861751265556176
+        }
+      }
+    },
+    "button-press-v2/shifted": {
+      "frozen": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 29,
+          "success_percent": 6.444444444444445,
+          "repeat_percent": [
+            6.0,
+            6.666666666666667,
+            6.666666666666667
+          ],
+          "repeat_sd_percent": 0.3849001794597507
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 29,
+          "success_percent": 6.444444444444445,
+          "repeat_percent": [
+            6.0,
+            6.666666666666667,
+            6.666666666666667
+          ],
+          "repeat_sd_percent": 0.3849001794597507
+        }
+      },
+      "unpaired": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 208,
+          "success_percent": 46.22222222222222,
+          "repeat_percent": [
+            54.666666666666664,
+            38.0,
+            46.0
+          ],
+          "repeat_sd_percent": 8.335555259338244
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 208,
+          "success_percent": 46.22222222222222,
+          "repeat_percent": [
+            54.666666666666664,
+            38.0,
+            46.0
+          ],
+          "repeat_sd_percent": 8.335555259338244
+        }
+      },
+      "pair_bce_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 316,
+          "success_percent": 70.22222222222221,
+          "repeat_percent": [
+            70.0,
+            71.33333333333334,
+            69.33333333333334
+          ],
+          "repeat_sd_percent": 1.0183501544346323
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 316,
+          "success_percent": 70.22222222222221,
+          "repeat_percent": [
+            70.0,
+            71.33333333333334,
+            69.33333333333334
+          ],
+          "repeat_sd_percent": 1.0183501544346323
+        }
+      },
+      "pair_bce": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 446,
+          "success_percent": 99.11111111111111,
+          "repeat_percent": [
+            99.33333333333333,
+            99.33333333333333,
+            98.66666666666667
+          ],
+          "repeat_sd_percent": 0.38490017945974503
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 446,
+          "success_percent": 99.11111111111111,
+          "repeat_percent": [
+            99.33333333333333,
+            99.33333333333333,
+            98.66666666666667
+          ],
+          "repeat_sd_percent": 0.38490017945974503
+        }
+      },
+      "paired_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 320,
+          "success_percent": 71.11111111111111,
+          "repeat_percent": [
+            70.66666666666667,
+            72.0,
+            70.66666666666667
+          ],
+          "repeat_sd_percent": 0.7698003589194983
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 320,
+          "success_percent": 71.11111111111111,
+          "repeat_percent": [
+            70.66666666666667,
+            72.0,
+            70.66666666666667
+          ],
+          "repeat_sd_percent": 0.7698003589194983
+        }
+      },
+      "placebo": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 29,
+          "success_percent": 6.444444444444445,
+          "repeat_percent": [
+            6.0,
+            6.666666666666667,
+            6.666666666666667
+          ],
+          "repeat_sd_percent": 0.3849001794597507
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 29,
+          "success_percent": 6.444444444444445,
+          "repeat_percent": [
+            6.0,
+            6.666666666666667,
+            6.666666666666667
+          ],
+          "repeat_sd_percent": 0.3849001794597507
+        }
+      },
+      "shuffled_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 96,
+          "success_percent": 21.333333333333336,
+          "repeat_percent": [
+            16.0,
+            17.333333333333336,
+            30.666666666666664
+          ],
+          "repeat_sd_percent": 8.110350040397623
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 96,
+          "success_percent": 21.333333333333336,
+          "repeat_percent": [
+            16.0,
+            17.333333333333336,
+            30.666666666666664
+          ],
+          "repeat_sd_percent": 8.110350040397623
+        }
+      },
+      "shuffled": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 136,
+          "success_percent": 30.22222222222222,
+          "repeat_percent": [
+            22.666666666666664,
+            25.333333333333336,
+            42.66666666666667
+          ],
+          "repeat_sd_percent": 10.859370420329439
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 136,
+          "success_percent": 30.22222222222222,
+          "repeat_percent": [
+            22.666666666666664,
+            25.333333333333336,
+            42.66666666666667
+          ],
+          "repeat_sd_percent": 10.859370420329439
+        }
+      },
+      "paired": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 450,
+          "success_percent": 100.0,
+          "repeat_percent": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "repeat_sd_percent": 0.0
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 450,
+          "success_percent": 100.0,
+          "repeat_percent": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "repeat_sd_percent": 0.0
+        }
+      },
+      "factual": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 446,
+          "success_percent": 99.11111111111111,
+          "repeat_percent": [
+            99.33333333333333,
+            98.0,
+            100.0
+          ],
+          "repeat_sd_percent": 1.0183501544346307
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 446,
+          "success_percent": 99.11111111111111,
+          "repeat_percent": [
+            99.33333333333333,
+            98.0,
+            100.0
+          ],
+          "repeat_sd_percent": 1.0183501544346307
+        }
+      },
+      "factual_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 317,
+          "success_percent": 70.44444444444444,
+          "repeat_percent": [
+            70.0,
+            70.66666666666667,
+            70.66666666666667
+          ],
+          "repeat_sd_percent": 0.38490017945975324
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 317,
+          "success_percent": 70.44444444444444,
+          "repeat_percent": [
+            70.0,
+            70.66666666666667,
+            70.66666666666667
+          ],
+          "repeat_sd_percent": 0.38490017945975324
+        }
+      },
+      "unpaired_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 135,
+          "success_percent": 30.0,
+          "repeat_percent": [
+            32.0,
+            24.666666666666668,
+            33.33333333333333
+          ],
+          "repeat_sd_percent": 4.666666666666664
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 135,
+          "success_percent": 30.0,
+          "repeat_percent": [
+            32.0,
+            24.666666666666668,
+            33.33333333333333
+          ],
+          "repeat_sd_percent": 4.666666666666664
+        }
+      }
+    },
+    "button-press-v2/nominal": {
+      "frozen": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 450,
+          "success_percent": 100.0,
+          "repeat_percent": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "repeat_sd_percent": 0.0
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 450,
+          "success_percent": 100.0,
+          "repeat_percent": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "repeat_sd_percent": 0.0
+        }
+      },
+      "placebo": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 450,
+          "success_percent": 100.0,
+          "repeat_percent": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "repeat_sd_percent": 0.0
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 450,
+          "success_percent": 100.0,
+          "repeat_percent": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "repeat_sd_percent": 0.0
+        }
+      },
+      "factual": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 34,
+          "success_percent": 7.555555555555555,
+          "repeat_percent": [
+            3.3333333333333335,
+            4.0,
+            15.333333333333332
+          ],
+          "repeat_sd_percent": 6.743995957997119
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 34,
+          "success_percent": 7.555555555555555,
+          "repeat_percent": [
+            3.3333333333333335,
+            4.0,
+            15.333333333333332
+          ],
+          "repeat_sd_percent": 6.743995957997119
+        }
+      },
+      "unpaired": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 21,
+          "success_percent": 4.666666666666667,
+          "repeat_percent": [
+            7.333333333333333,
+            4.0,
+            2.666666666666667
+          ],
+          "repeat_sd_percent": 2.403700850309326
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 21,
+          "success_percent": 4.666666666666667,
+          "repeat_percent": [
+            7.333333333333333,
+            4.0,
+            2.666666666666667
+          ],
+          "repeat_sd_percent": 2.403700850309326
+        }
+      },
+      "pair_bce_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 424,
+          "success_percent": 94.22222222222221,
+          "repeat_percent": [
+            96.66666666666667,
+            90.0,
+            96.0
+          ],
+          "repeat_sd_percent": 3.6717136981907363
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 424,
+          "success_percent": 94.22222222222221,
+          "repeat_percent": [
+            96.66666666666667,
+            90.0,
+            96.0
+          ],
+          "repeat_sd_percent": 3.6717136981907363
+        }
+      },
+      "pair_bce": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 23,
+          "success_percent": 5.111111111111112,
+          "repeat_percent": [
+            3.3333333333333335,
+            4.666666666666667,
+            7.333333333333333
+          ],
+          "repeat_sd_percent": 2.036700308869262
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 23,
+          "success_percent": 5.111111111111112,
+          "repeat_percent": [
+            3.3333333333333335,
+            4.666666666666667,
+            7.333333333333333
+          ],
+          "repeat_sd_percent": 2.036700308869262
+        }
+      },
+      "shuffled": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 76,
+          "success_percent": 16.88888888888889,
+          "repeat_percent": [
+            13.333333333333334,
+            16.666666666666664,
+            20.666666666666668
+          ],
+          "repeat_sd_percent": 3.671713698190735
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 76,
+          "success_percent": 16.88888888888889,
+          "repeat_percent": [
+            13.333333333333334,
+            16.666666666666664,
+            20.666666666666668
+          ],
+          "repeat_sd_percent": 3.671713698190735
+        }
+      },
+      "shuffled_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 425,
+          "success_percent": 94.44444444444444,
+          "repeat_percent": [
+            96.66666666666667,
+            90.0,
+            96.66666666666667
+          ],
+          "repeat_sd_percent": 3.8490017945975077
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 425,
+          "success_percent": 94.44444444444444,
+          "repeat_percent": [
+            96.66666666666667,
+            90.0,
+            96.66666666666667
+          ],
+          "repeat_sd_percent": 3.8490017945975077
+        }
+      },
+      "factual_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 430,
+          "success_percent": 95.55555555555556,
+          "repeat_percent": [
+            96.66666666666667,
+            91.33333333333333,
+            98.66666666666667
+          ],
+          "repeat_sd_percent": 3.7908271353848897
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 430,
+          "success_percent": 95.55555555555556,
+          "repeat_percent": [
+            96.66666666666667,
+            91.33333333333333,
+            98.66666666666667
+          ],
+          "repeat_sd_percent": 3.7908271353848897
+        }
+      },
+      "unpaired_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 423,
+          "success_percent": 94.0,
+          "repeat_percent": [
+            97.33333333333334,
+            88.66666666666667,
+            96.0
+          ],
+          "repeat_sd_percent": 4.666666666666668
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 423,
+          "success_percent": 94.0,
+          "repeat_percent": [
+            97.33333333333334,
+            88.66666666666667,
+            96.0
+          ],
+          "repeat_sd_percent": 4.666666666666668
+        }
+      },
+      "paired_gate": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 439,
+          "success_percent": 97.55555555555556,
+          "repeat_percent": [
+            96.66666666666667,
+            97.33333333333334,
+            98.66666666666667
+          ],
+          "repeat_sd_percent": 1.0183501544346305
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 439,
+          "success_percent": 97.55555555555556,
+          "repeat_percent": [
+            96.66666666666667,
+            97.33333333333334,
+            98.66666666666667
+          ],
+          "repeat_sd_percent": 1.0183501544346305
+        }
+      },
+      "paired": {
+        "success_once": {
+          "episodes": 450,
+          "successes": 56,
+          "success_percent": 12.444444444444445,
+          "repeat_percent": [
+            5.333333333333334,
+            15.333333333333332,
+            16.666666666666664
+          ],
+          "repeat_sd_percent": 6.194382162118378
+        },
+        "success_terminal": {
+          "episodes": 450,
+          "successes": 55,
+          "success_percent": 12.222222222222221,
+          "repeat_percent": [
+            4.666666666666667,
+            15.333333333333332,
+            16.666666666666664
+          ],
+          "repeat_sd_percent": 6.577177149754996
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "name": "stable-worldmodel",
+    "revision": "abdced49809d5eae38e24b27dc7b635c502c4812",
+    "url": "https://github.com/galilai-group/stable-worldmodel.git",
+    "overlays": [
+      "stable_worldmodel/__init__.py",
+      "stable_worldmodel/data/formats/hdf5.py",
+      "stable_worldmodel/envs/pusht/env.py",
+      "stable_worldmodel/policy.py",
+      "stable_worldmodel/solver/cem.py",
+      "stable_worldmodel/solver/utils.py",
+      "stable_worldmodel/world/env_pool.py",
+      "stable_worldmodel/world/world.py",
+      "stable_worldmodel/doppler.py"
+    ],
+    "license": "MIT (upstream LICENSE or package metadata)"
+  },
+  {
+    "name": "le-wm",
+    "revision": "8edfeb336732b5f3ce7b8b210d0ba370a09e2cac",
+    "url": "https://github.com/lucas-maes/le-wm.git",
+    "overlays": [
+      "eval_object.py",
+      "config/eval/pusht.yaml"
+    ],
+    "license": "MIT (upstream LICENSE or package metadata)"
+  }
+]

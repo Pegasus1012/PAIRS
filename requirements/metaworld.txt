@@ -1,0 +1,6 @@
+# Simulator packages for the recorded V2 task API. Install in its own environment.
+# Install the matching PyTorch build separately; see docs/ENVIRONMENT_zh.md.
+numpy==1.24.4
+gymnasium==0.29.1
+mujoco==2.3.7
+git+https://github.com/Farama-Foundation/Metaworld.git@c822f28f582ba1ad49eb5dcf61016566f28003ba

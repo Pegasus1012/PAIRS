@@ -1,0 +1,143 @@
+{
+  "source_archive": "DOPPLER__Measuring_Counterfactual_Action_Effectsin_the_Changed_Environment (1).zip",
+  "source_sha256": "50816c45fbb09b0755e559801b1f26e3dc1a8af9d2a5ecdfbe73860d219a9483",
+  "policy": "Repeat main-paper numbers exactly as printed. Do not modify raw experiment files to match the paper. Conflicting legacy results require protocol/source reconciliation before inclusion.",
+  "main_table": {
+    "source": "sec/4_main_table.tex",
+    "columns": [
+      "PushT",
+      "PushCube",
+      "Door",
+      "Drawer",
+      "Button",
+      "Avg."
+    ],
+    "rows": {
+      "LE-WM": [
+        "23.8",
+        "69.1",
+        "52.4",
+        "45.1",
+        "6.4",
+        "39.4"
+      ],
+      "AdaJEPA": [
+        "34.2",
+        "80.4",
+        "90.1",
+        "98.2",
+        "99.1",
+        "80.4"
+      ],
+      "Do-JEPA": [
+        "25.8",
+        "63.3",
+        "49.6",
+        "47.1",
+        "46.2",
+        "46.4"
+      ],
+      "PAIRS": [
+        "54.0",
+        "91.7",
+        "90.9",
+        "100.0",
+        "100.0",
+        "87.3"
+      ]
+    },
+    "delta_vs_lewm": [
+      "30.2",
+      "22.6",
+      "38.5",
+      "54.9",
+      "93.6",
+      "47.9"
+    ]
+  },
+  "correspondence": {
+    "source": "sec/4_experiments.tex",
+    "columns": [
+      "PushT",
+      "PushCube",
+      "Door",
+      "Drawer",
+      "Button"
+    ],
+    "rows": {
+      "Unpaired": [
+        "25.8",
+        "59.6",
+        "49.6",
+        "47.1",
+        "46.2"
+      ],
+      "Shuffled": [
+        "26.2",
+        "41.8",
+        "45.1",
+        "47.1",
+        "30.2"
+      ],
+      "PAIRS": [
+        "54.0",
+        "91.7",
+        "90.9",
+        "100.0",
+        "100.0"
+      ]
+    }
+  },
+  "controlled_pusht": {
+    "source": "sec/4_experiments.tex",
+    "rows": {
+      "LE-WM": {
+        "mean": "24.7",
+        "sd": "3.5"
+      },
+      "AdaJEPA": {
+        "mean": "25.6",
+        "sd": "0.8"
+      },
+      "Do-JEPA": {
+        "mean": "25.8",
+        "sd": "6.3"
+      },
+      "PAIRS": {
+        "mean": "48.9",
+        "sd": "3.3"
+      }
+    }
+  },
+  "reuse": {
+    "source": "sec/4_experiments.tex",
+    "candidate_counts": [
+      2,
+      4,
+      7
+    ],
+    "before_percent": [
+      "23.3",
+      "23.3",
+      "23.3"
+    ],
+    "gains_pp": [
+      "14.7",
+      "29.6",
+      "33.3"
+    ],
+    "cjepa_before_percent": "23.3",
+    "cjepa_after_percent": "50.7",
+    "cjepa_gain_pp": "27.4"
+  },
+  "headline": {
+    "average_success_percent": "87.3",
+    "relative_gain_over_strongest_percent": "8.6",
+    "average_gain_vs_adajepa_pp": "6.9"
+  },
+  "validation_status": "Printed numeric cells checked directly against the designated PDF; source archive differs from the PDF; not independent experimental verification.",
+  "author_instruction_zh": "\u6570\u5b57\u5168\u90e8\u4ee5\u6b63\u6587\u4e3a\u4e3b\uff1b\u6b63\u6587\u5df2\u7ecf\u6539\u4e0d\u4e86\u4e86\u3002",
+  "source_pdf": "DOPPLER__Measuring_Counterfactual_Action_Effectsin_the_Changed_Environment (7).pdf",
+  "source_pdf_sha256": "5ca9a65a74cac70101a2c6c0a6b841793646e16a410367598d7d828b94e4c517",
+  "kind": "printed-paper transcription, not generated evaluation output"
+}

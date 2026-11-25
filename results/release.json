@@ -1,0 +1,13 @@
+{
+  "schema": "pairs.public_release.v1",
+  "repository": "https://github.com/Pegasus1012/PAIRS",
+  "version": "v0.1.0",
+  "release_url": "https://github.com/Pegasus1012/PAIRS/releases/tag/v0.1.0",
+  "data_asset": {
+    "file": "PAIRS_release_data_v0.1.0.tar.gz",
+    "bytes": 918776549,
+    "sha256": "5f54ae6f800ea832cccd3378043bf3f44fe1eb7efebe051145de708469b34501",
+    "download_url": "https://github.com/Pegasus1012/PAIRS/releases/download/v0.1.0/PAIRS_release_data_v0.1.0.tar.gz"
+  },
+  "coverage": "CPU workflow checked; archived result recount; simulator sources and pinned integrations. Original controlled predictor latent pool missing; full new GPU rollout not claimed."
+}

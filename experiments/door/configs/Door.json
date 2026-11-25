@@ -1,0 +1,54 @@
+{
+  "protocol": "door_mixed_nominal_fair_formal_v6",
+  "env_id": "Door",
+  "checkpoint": null,
+  "policy": "fixed heuristic",
+  "control_mode": "OSC_POSE",
+  "candidates": [
+    -42,
+    -21,
+    0,
+    21,
+    42
+  ],
+  "shifts": [
+    -42,
+    42
+  ],
+  "prefix_steps": 4,
+  "horizon": 80,
+  "adaptation_starts": 64,
+  "test_starts": 150,
+  "repeats": 3,
+  "seed_base": 1900000000,
+  "development_starts": 32,
+  "development_adaptation": 48,
+  "development_test": 32,
+  "nominal_min": 0.7,
+  "degradation_min": 0.1,
+  "oracle_gain_min": 0.1,
+  "state_atol": 1e-06,
+  "trajectory_atol": 1e-05,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "score_l2": 0.0001,
+  "optimizer_steps": 600,
+  "primary_metric": "official success_once over the configured horizon; terminal_success retained separately",
+  "factual_budget": "64*(4+6*76)=29440 env.step;368*80=29440 env.step; resets/restore/time reported separately",
+  "training": "per-task adaptation; three independent collections; common frozen base weights, no zero-shot cross-task claim",
+  "formal_status": "FROZEN BEFORE NEW FORMAL EVALUATION; all repeats and signs retained",
+  "collection_shifts": [
+    -42,
+    0,
+    42
+  ],
+  "factual_episodes": 368,
+  "primary_endpoint": "shifted success_once paired minus independent factual, hierarchical paired bootstrap over 3 collection-training-evaluation repeats",
+  "secondary_endpoints": [
+    "matched frozen gain",
+    "nominal retention and harms",
+    "per-shift results",
+    "unpaired/shuffled controls"
+  ],
+  "selection": "one frozen configuration after v5 development; no test-based tuning or early stopping; not a claim of optimized factual or SOTA"
+}

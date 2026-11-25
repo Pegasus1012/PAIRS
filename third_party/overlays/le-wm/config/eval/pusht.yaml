@@ -1,0 +1,87 @@
+defaults:
+  - launcher: local
+  - solver: cem
+  - _self_
+
+world:
+  env_name: swm/PushT-v1
+  num_envs: ${eval.num_eval}
+  max_episode_steps: ??? # make sure it's >= eval_budget
+
+dataset:
+  stats: ${eval.dataset_name}
+  keys_to_cache:
+    - action
+    - proprio
+    - state
+
+seed: 42
+policy: random # ckpt name or random
+
+plan_config:
+  horizon: 5
+  receding_horizon: 5
+  action_block: 5 # frameskip
+
+# evaluation from dataset (replay expert trajectories)
+eval:
+  num_eval: 50
+  save_video: true
+  # Optional AdaJEPA baseline.  The faithful protocol uses
+  # sequential_starts=true, receding_horizon=1, recent5 replay, and resets the
+  # adapted tensors before each episode.  The matched-budget factual WM
+  # control keeps the DOPPLER planner settings and persists across acquisition
+  # batches before a frozen held-out evaluation.
+  sequential_starts: false
+  adajepa:
+    enabled: false
+    persistent: false
+    predictor_lr: 5.0e-4
+    encoder_lr: 1.0e-5
+    adaptation_steps: 1
+    recent_chunks: 5
+    adapt_encoder_head: true
+    load_state: null
+    save_state: null
+  # Optional fixed held-out start suite.  The manifest stores dataset row
+  # indices and is validated against the dataset/protocol before evaluation.
+  start_manifest: null
+  # Optional DOPPLER action-sequence reranker.  The artifact is accepted only
+  # if its held-out grouped-preference gate passed during training.
+  doppler_reranker: null
+  # Optional PAIRS score injected into every TD-MPC2 MPPI elite update. This
+  # changes the search distribution instead of only selecting the final top-k.
+  doppler_mppi_preference: null
+  doppler_mppi_preference_weight: 1.0
+  # Optional direct plan-generating heads. They can emit actions that were not
+  # in the frozen planner's candidate set.
+  doppler_residual_policy: null
+  doppler_internalized_policy: null
+  doppler_basis_policy: null
+  doppler_basis_application_mode: repeated
+  # Optional learned residual action rotation inferred only from observable
+  # command--response history.  No hidden mechanism value is passed to it.
+  doppler_response_adapter: null
+  # Analytical command--response system-identification baseline.  Uses the
+  # same observable prefix as DOPPLER and no hidden mechanism value.
+  system_id_response_adapter: false
+  system_id_activation_threshold_degrees: 5.0
+  goal_offset_steps: 25
+  eval_budget: 50
+  img_size: 224
+  dataset_name: pusht_expert_train
+  callables:
+    # -- set state
+    - method: _set_state
+      args:
+        state:
+          value: state
+    # -- set goal state
+    - method: _set_goal_state
+      args:
+        goal_state:
+          value: goal_state
+
+output:
+  filename: pusht_results.txt
+  structured_filename: null

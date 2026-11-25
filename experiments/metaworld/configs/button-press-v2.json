@@ -1,0 +1,42 @@
+{
+  "protocol": "fairness_retention_v4_development",
+  "env_id": "button-press-v2",
+  "checkpoint": "button-press-v2_bc.pt",
+  "policy": "task-specific BC MLP learned from official scripted expert data",
+  "control_mode": "MetaWorld Cartesian delta + gripper",
+  "candidates": [
+    -90,
+    -60,
+    -45,
+    0,
+    45,
+    60,
+    90
+  ],
+  "shifts": [
+    -45,
+    45
+  ],
+  "prefix_steps": 4,
+  "horizon": 150,
+  "adaptation_starts": 64,
+  "test_starts": 150,
+  "repeats": 3,
+  "seed_base": 610000000,
+  "development_starts": 32,
+  "development_adaptation": 16,
+  "development_test": 16,
+  "nominal_min": 0.7,
+  "degradation_min": 0.1,
+  "oracle_gain_min": 0.1,
+  "state_atol": 1e-06,
+  "trajectory_atol": 1e-05,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "score_l2": 0.0001,
+  "optimizer_steps": 600,
+  "primary_metric": "official success_once over the configured horizon; terminal_success retained separately",
+  "factual_budget": "500 complete independent factual episodes with uniform candidate propensity; 75,000 prefix-plus-continuation env.step transitions versus 75,008 for 64 paired starts x 8 continuations (8-step deficit); reset/physics/wall-time costs separately reported",
+  "training": "per-task adaptation; three independent collections; common frozen base weights, no zero-shot cross-task claim",
+  "formal_status": "locked matched-budget evaluation; paper eligibility pending all three audited repeats"
+}

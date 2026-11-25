@@ -1,0 +1,15 @@
+{
+  "scope": "Isolated writable local venv; read-only installed research dependencies reused. GPU runtime not reproduced.",
+  "versions": {
+    "numpy": "2.2.6",
+    "torch": "2.13.0",
+    "torchvision": "0.28.0",
+    "pytest": "9.1.1",
+    "matplotlib": "3.10.9",
+    "hydra-core": "1.3.4",
+    "stable-pretraining": "0.1.8",
+    "gymnasium": "1.3.0",
+    "h5py": "3.16.0",
+    "setuptools": "75.3.2"
+  }
+}

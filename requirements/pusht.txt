@@ -1,0 +1,6 @@
+# Leaf dependencies from the checked local integration environment.
+# Source import was checked; a fresh GPU rollout with these pins was not run.
+pygame==2.6.1
+pymunk==7.3.0
+shapely==2.1.2
+scikit-learn>=1.3

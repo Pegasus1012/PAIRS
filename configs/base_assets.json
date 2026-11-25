@@ -1,0 +1,15 @@
+{
+  "lewm_object": {
+    "provider": "https://huggingface.co/quentinll/lewm-pusht",
+    "historical_filename": "lewm_object.ckpt",
+    "sha256": "c57169554d6ce0da6c7f100c67d84daf9cf7fb568558bfe106cc22d6c33ad624",
+    "bytes": 72346293,
+    "bundled": false,
+    "note": "Historical serialized object; modern weights-only export is a different format"
+  },
+  "pusht_dataset": {
+    "provider": "https://huggingface.co/collections/quentinll/lewm",
+    "historical_filename": "pusht_expert_train.h5",
+    "bundled": false
+  }
+}

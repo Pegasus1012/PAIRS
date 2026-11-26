@@ -36,6 +36,7 @@ Compact paired data and evaluation arrays are included in `data/`. Additional we
 - [Simulation and collection](docs/SIMULATION.md)
 - [Data and checkpoints](docs/DATA.md)
 - [Experiment coverage and reproduction status](docs/RELEASE_GUIDE.md)
+- [Supplement-to-code map and numerical checks](docs/SUPPLEMENT.md)
 
 ## License and citation
 
